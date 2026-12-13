@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="img/hero.png" alt="hero" width="100%" />
+  <img src="img/hero.jpg" alt="Oil painting of a winding meadow path and lone tree below the white Genyen glacier" width="100%" />
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=F7F7F7&center=true&vCenter=true&width=560&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+benym;Focusing+on+AI+Agent+%26+Cloud+Native" />
@@ -36,11 +36,13 @@
   💡 Participated in research on <b>Graph Embedding</b> and <b>Generative AI</b><br/>
   🌱 Passionate about open source — building and contributing to AI Agent ecosystems
 </div>
-<br/>
+
+<!--
 <p align="center">
   <a href="https://ghfind.com/u/benym?ref=badge"><img src="https://ghfind.com/api/card/mini/benym?variant=radar&amp;theme=light&amp;lang=zh" alt="GitHub Roast 雷达评分卡" width="66%" /></a>
   <img src=".github/profile/flow-card.svg" alt="持续流动的 Agent 编排动效" width="33%" />
 </p>
+-->
 
 ### 🌟 Open Source
 
