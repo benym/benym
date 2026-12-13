@@ -19,7 +19,7 @@
   <a href="https://www.xiaohongshu.com/user/profile/5f4dc81a000000000101eaa8"><img src="https://img.shields.io/badge/小红书-FF2442?style=flat-square&logo=xiaohongshu&logoColor=white" alt="小红书 / RedNote" /></a>
   <br/>
   <a href="https://www.reddit.com/user/SatisfactionWild7744/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit" /></a>
-  <a href="https://x.com/rpamis"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-000000?style=flat-square&logo=x&logoColor=white" alt="X / Twitter" /></a>
+  <a href="https://x.com/benymlxy"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-000000?style=flat-square&logo=x&logoColor=white" alt="X / Twitter" /></a>
   <a href="https://steamcommunity.com/id/benbalabala/"><img src="https://img.shields.io/badge/Steam-171A21?style=flat-square&logo=steam&logoColor=white" alt="Steam" /></a>
   <a href="https://www.npmjs.com/package/@rpamis/comet"><img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" /></a>
   <a href="https://www.youtube.com/"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
