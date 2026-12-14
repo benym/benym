@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">benym&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 13, Total Commits  (last year) : 1174, Total PRs: 161, Total Issues: 142, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 13, Total Commits  (last year) : 1173, Total PRs: 161, Total Issues: 142, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.66705617194356;
+        stroke-dashoffset: 82.67154299973393;
       }
     }
   
